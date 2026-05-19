@@ -58,7 +58,7 @@ export default function SocialFeed() {
             >
               <img src={post.src} alt={post.alt} loading="lazy" />
               <div className="social__post-overlay">
-                <FiInstagram size={24} />
+                <FaInstagram size={24} />
               </div>
             </motion.div>
           ))}
